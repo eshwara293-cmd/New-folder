@@ -51,7 +51,7 @@
 
     // If URL hash matches a category, activate that filter on load
     var hash = window.location.hash.slice(1);
-    if (hash && ['reflections', 'low-angle', 'props', 'silhouettes'].indexOf(hash) !== -1) {
+    if (hash && ['reflections', 'low-angle', 'props', 'silhouettes', 'blue-landscapes'].indexOf(hash) !== -1) {
       var matchBtn = document.querySelector('.filter-btn[data-filter="' + hash + '"]');
       if (matchBtn) {
         matchBtn.click();
